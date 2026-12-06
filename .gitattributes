@@ -1,0 +1,8 @@
+# Enforce LF for shell scripts so ./mvnw works on Linux/macOS & CI
+mvnw text eol=lf
+*.sh text eol=lf
+
+# Enforce CRLF for Windows batch scripts
+mvnw.cmd text eol=crlf
+*.bat text eol=crlf
+*.cmd text eol=crlf

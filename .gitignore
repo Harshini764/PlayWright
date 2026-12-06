@@ -1,0 +1,32 @@
+# Maven build output
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+
+# TestNG default output
+test-output/
+
+# Playwright artifacts
+screenshots/
+traces/
+playwright-report/
+
+# IDE & Editor files
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.classpath
+.project
+.settings/
+.factorypath
+
+# OS & Logs
+.DS_Store
+Thumbs.db
+*.log
